@@ -378,5 +378,120 @@
     "id": "tyler-meiser",
     "photo": "players/tyler-meiser.png",
     "fotmobUrl": null
+  },
+  "brian-schwake": {
+    "id": "brian_schwake",
+    "photo": "players/brian-schwake.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1169991/brian-schwake"
+  },
+  "andrew-thomas": {
+    "id": "andrew_thomas",
+    "photo": "players/andrew-thomas.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1268000/andrew-thomas"
+  },
+  "reed-baker-whiting": {
+    "id": "reed_baker_whiting",
+    "photo": "players/reed-baker-whiting.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1190765/reed-baker-whiting"
+  },
+  "mauricio-cuevas": {
+    "id": "mauricio_cuevas",
+    "photo": "players/mauricio-cuevas.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1079040/mauricio-cuevas"
+  },
+  "nathan-harriel": {
+    "id": "nathan_harriel",
+    "photo": "players/nathan-harriel.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1078071/nathan-harriel"
+  },
+  "stuart-hawkins": {
+    "id": "stuart_hawkins",
+    "photo": "players/stuart-hawkins.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1500405/stuart-russell-hawkins"
+  },
+  "anthony-markanich": {
+    "id": "anthony_markanich",
+    "photo": "players/anthony-markanich.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1339585/anthony-markanich"
+  },
+  "nolan-norris": {
+    "id": "nolan_norris",
+    "photo": "players/nolan-norris.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1440042/nolan-norris"
+  },
+  "reid-roberts": {
+    "id": "reid_roberts",
+    "photo": "players/reid-roberts.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1715118/reid-roberts"
+  },
+  "robert-deziel": {
+    "id": "robert_deziel",
+    "photo": "players/robert-deziel.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1584565/robert-deziel-jr"
+  },
+  "tate-johnson": {
+    "id": "tate_johnson",
+    "photo": "players/tate-johnson.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1368139/tate-johnson"
+  },
+  "ethan-kohler": {
+    "id": "ethan_kohler",
+    "photo": "players/ethan-kohler.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1448104/ethan-kohler"
+  },
+  "drew-murray": {
+    "id": "drew_murray",
+    "photo": "players/drew-murray.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1448108/drew-murray"
+  },
+  "joshua-wynder": {
+    "id": "joshua_wynder",
+    "photo": "players/joshua-wynder.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1252908/joshua-wynder"
+  },
+  "snyder-brunell": {
+    "id": "snyder_brunell",
+    "photo": "players/snyder-brunell.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1529380/snyder-brunell"
+  },
+  "santiago-castaneda": {
+    "id": "santiago_castaneda",
+    "photo": "players/santiago-castaneda.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1362492/santiago-castaneda"
+  },
+  "matthew-corcoran": {
+    "id": "matthew_corcoran",
+    "photo": "players/matthew-corcoran.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1341159/matthew-corcoran"
+  },
+  "taha-habroune": {
+    "id": "taha_habroune",
+    "photo": "players/taha-habroune.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1482266/taha-habroune"
+  },
+  "owen-wolff": {
+    "id": "owen_wolff",
+    "photo": "players/owen-wolff.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1300906/owen-wolff"
+  },
+  "david-vazquez": {
+    "id": "david_vazquez",
+    "photo": "players/david-vazquez.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1464483/david-vazquez"
+  },
+  "milan-iloski": {
+    "id": "milan_iloski",
+    "photo": "players/milan-iloski.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1136311/milan-iloski"
+  },
+  "sebastian-gomez": {
+    "id": "sebastian_gomez",
+    "photo": "players/sebastian-gomez.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1660654/sebastian-gomez"
+  },
+  "quinn-sullivan": {
+    "id": "quinn_sullivan",
+    "photo": "players/quinn-sullivan.png",
+    "fotmobUrl": "https://www.fotmob.com/players/1171007/quinn-sullivan"
   }
 }

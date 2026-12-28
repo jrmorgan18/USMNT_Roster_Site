@@ -1,0 +1,212 @@
+{
+  "updated_on": "2026-12-28",
+  "players": [
+    {
+      "name": "Brian Schwake",
+      "profile": "brian-schwake",
+      "position": "GK",
+      "club": "Nashville SC",
+      "league": "Major League Soccer",
+      "age_2030": 28,
+      "reason": "Called up by the senior team since the 2026 World Cup"
+    },
+    {
+      "name": "Andrew Thomas",
+      "profile": "andrew-thomas",
+      "position": "GK",
+      "club": "Seattle Sounders",
+      "league": "Major League Soccer",
+      "age_2030": 31,
+      "reason": "Called up by the senior team since the 2026 World Cup"
+    },
+    {
+      "name": "Reed Baker-Whiting",
+      "profile": "reed-baker-whiting",
+      "position": "FB",
+      "club": "Nashville SC",
+      "league": "Major League Soccer",
+      "age_2030": 25,
+      "reason": "Called up by the senior team since the 2026 World Cup"
+    },
+    {
+      "name": "Mauricio Cuevas",
+      "profile": "mauricio-cuevas",
+      "position": "FB",
+      "club": "Santos Laguna",
+      "league": "Liga MX",
+      "age_2030": 27,
+      "reason": "Called up by the senior team since the 2026 World Cup"
+    },
+    {
+      "name": "Nathan Harriel",
+      "profile": "nathan-harriel",
+      "position": "CB",
+      "club": "Philadelphia Union",
+      "league": "Major League Soccer",
+      "age_2030": 29,
+      "reason": "Called up by the senior team since the 2026 World Cup"
+    },
+    {
+      "name": "Stuart Hawkins",
+      "profile": "stuart-hawkins",
+      "position": "CB",
+      "club": "Seattle Sounders",
+      "league": "Major League Soccer",
+      "age_2030": 23,
+      "reason": "Called up by the senior team since the 2026 World Cup"
+    },
+    {
+      "name": "Anthony Markanich",
+      "profile": "anthony-markanich",
+      "position": "FB",
+      "club": "Minnesota United",
+      "league": "Major League Soccer",
+      "age_2030": 30,
+      "reason": "Called up by the senior team since the 2026 World Cup"
+    },
+    {
+      "name": "Nolan Norris",
+      "profile": "nolan-norris",
+      "position": "CB",
+      "club": "FC Dallas",
+      "league": "Major League Soccer",
+      "age_2030": 25,
+      "reason": "Called up by the senior team since the 2026 World Cup"
+    },
+    {
+      "name": "Reid Roberts",
+      "profile": "reid-roberts",
+      "position": "CB",
+      "club": "San Jose Earthquakes",
+      "league": "Major League Soccer",
+      "age_2030": 26,
+      "reason": "Called up by the senior team since the 2026 World Cup"
+    },
+    {
+      "name": "Robert Deziel Jr.",
+      "profile": "robert-deziel",
+      "position": "CB",
+      "club": "Legia Warsaw",
+      "league": "Ekstraklasa",
+      "age_2030": 24,
+      "reason": "U-23 camp player with regular first-team minutes"
+    },
+    {
+      "name": "Tate Johnson",
+      "profile": "tate-johnson",
+      "position": "FB",
+      "club": "Vancouver Whitecaps",
+      "league": "Major League Soccer",
+      "age_2030": 24,
+      "reason": "U-23 camp player with regular first-team minutes"
+    },
+    {
+      "name": "Ethan Kohler",
+      "profile": "ethan-kohler",
+      "position": "CB",
+      "club": "New England Revolution",
+      "league": "Major League Soccer",
+      "age_2030": 25,
+      "reason": "U-23 camp player with regular first-team minutes"
+    },
+    {
+      "name": "Drew Murray",
+      "profile": "drew-murray",
+      "position": "FB",
+      "club": "WSG Tirol",
+      "league": "Austrian Bundesliga",
+      "age_2030": 24,
+      "reason": "U-23 camp player with regular first-team minutes"
+    },
+    {
+      "name": "Joshua Wynder",
+      "profile": "joshua-wynder",
+      "position": "CB",
+      "club": "New England Revolution",
+      "league": "Major League Soccer",
+      "age_2030": 25,
+      "reason": "U-23 camp player with regular first-team minutes"
+    },
+    {
+      "name": "Snyder Brunell",
+      "profile": "snyder-brunell",
+      "position": "DM",
+      "club": "Seattle Sounders",
+      "league": "Major League Soccer",
+      "age_2030": 23,
+      "reason": "Called up by the senior team since the 2026 World Cup"
+    },
+    {
+      "name": "Santiago Castañeda",
+      "profile": "santiago-castaneda",
+      "position": "DM",
+      "club": "SC Paderborn",
+      "league": "Bundesliga",
+      "age_2030": 25,
+      "reason": "Called up by the senior team since the 2026 World Cup"
+    },
+    {
+      "name": "Matthew Corcoran",
+      "profile": "matthew-corcoran",
+      "position": "DM",
+      "club": "Charlotte FC",
+      "league": "Major League Soccer",
+      "age_2030": 24,
+      "reason": "Called up by the senior team since the 2026 World Cup"
+    },
+    {
+      "name": "Taha Habroune",
+      "profile": "taha-habroune",
+      "position": "CM",
+      "club": "Columbus Crew",
+      "league": "Major League Soccer",
+      "age_2030": 24,
+      "reason": "Called up by the senior team since the 2026 World Cup"
+    },
+    {
+      "name": "Owen Wolff",
+      "profile": "owen-wolff",
+      "position": "CM",
+      "club": "Sporting Kansas City",
+      "league": "Major League Soccer",
+      "age_2030": 25,
+      "reason": "Called up by the senior team since the 2026 World Cup"
+    },
+    {
+      "name": "David Vazquez",
+      "profile": "david-vazquez",
+      "position": "CM",
+      "club": "San Diego FC",
+      "league": "Major League Soccer",
+      "age_2030": 24,
+      "reason": "U-23 camp player with regular first-team minutes"
+    },
+    {
+      "name": "Milan Iloski",
+      "profile": "milan-iloski",
+      "position": "ST",
+      "club": "Philadelphia Union",
+      "league": "Major League Soccer",
+      "age_2030": 30,
+      "reason": "Called up by the senior team since the 2026 World Cup"
+    },
+    {
+      "name": "Sebastian Gomez",
+      "profile": "sebastian-gomez",
+      "position": "W",
+      "club": "Seattle Sounders",
+      "league": "Major League Soccer",
+      "age_2030": 24,
+      "reason": "U-23 camp player with regular first-team minutes"
+    },
+    {
+      "name": "Quinn Sullivan",
+      "profile": "quinn-sullivan",
+      "position": "W",
+      "club": "Philadelphia Union",
+      "league": "Major League Soccer",
+      "age_2030": 26,
+      "reason": "Senior international returning from an ACL injury"
+    }
+  ]
+}

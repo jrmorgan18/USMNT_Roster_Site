@@ -5,7 +5,7 @@ export default function PlayerCard({ player, selected, onToggle }) {
   return <div className={`player-card ${selected ? 'selected' : ''}`} data-player={player.profile}>
     <button type="button" className="player-card-toggle" aria-pressed={selected}
       aria-label={`${selected ? 'Remove' : 'Select'} ${player.name}`} onClick={() => onToggle(player.id)}>
-      <span className="player-board-rank">{player.rank ? `No. ${player.rank}` : 'Unranked'}</span>
+      <span className="player-board-rank">{player.rank ? `No. ${player.rank}` : player.onBoard ? 'Unranked' : 'Not on board'}</span>
       <PlayerAvatar player={player} />
       <span className="player-name">{player.name}</span>
       <span className={`player-position-badge ${player.position.toLowerCase()}`}>{player.boardPosition}</span>
