@@ -2,15 +2,6 @@
   "updated_on": "2026-12-28",
   "players": [
     {
-      "name": "Brian Schwake",
-      "profile": "brian-schwake",
-      "position": "GK",
-      "club": "Nashville SC",
-      "league": "Major League Soccer",
-      "age_2030": 28,
-      "reason": "Called up by the senior team since the 2026 World Cup"
-    },
-    {
       "name": "Andrew Thomas",
       "profile": "andrew-thomas",
       "position": "GK",
@@ -119,15 +110,6 @@
       "reason": "U-23 camp player with regular first-team minutes"
     },
     {
-      "name": "Joshua Wynder",
-      "profile": "joshua-wynder",
-      "position": "CB",
-      "club": "New England Revolution",
-      "league": "Major League Soccer",
-      "age_2030": 25,
-      "reason": "U-23 camp player with regular first-team minutes"
-    },
-    {
       "name": "Snyder Brunell",
       "profile": "snyder-brunell",
       "position": "DM",
@@ -137,28 +119,10 @@
       "reason": "Called up by the senior team since the 2026 World Cup"
     },
     {
-      "name": "Santiago Castañeda",
-      "profile": "santiago-castaneda",
-      "position": "DM",
-      "club": "SC Paderborn",
-      "league": "Bundesliga",
-      "age_2030": 25,
-      "reason": "Called up by the senior team since the 2026 World Cup"
-    },
-    {
       "name": "Matthew Corcoran",
       "profile": "matthew-corcoran",
       "position": "DM",
       "club": "Charlotte FC",
-      "league": "Major League Soccer",
-      "age_2030": 24,
-      "reason": "Called up by the senior team since the 2026 World Cup"
-    },
-    {
-      "name": "Taha Habroune",
-      "profile": "taha-habroune",
-      "position": "CM",
-      "club": "Columbus Crew",
       "league": "Major League Soccer",
       "age_2030": 24,
       "reason": "Called up by the senior team since the 2026 World Cup"
